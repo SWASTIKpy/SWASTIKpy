@@ -13,7 +13,7 @@
 
 <img src="./hd-about.svg" width="620" alt="about"/>
 
-> Just a CS major passionate about backend and ml.<br>
+> Just a CS major curious about backend and ml.<br>
 
 I think more than I build. When I build, it should be worry-free.<br>
 [online compiler backend](https://github.com/SWASTIKpy/online-compiler) — built the backend for an online compiler using Redis-backed job queues and Docker-based sandboxing for secure code execution.<br>
