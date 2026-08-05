@@ -14,7 +14,6 @@
 <img src="./hd-about.svg" width="620" alt="about"/>
 
 > Just a CS major passionate about backend and ml.<br>
-> never forget the power of your brain to forget.
 
 I think more than I build. When I build, it should be worry-free.<br>
 [online compiler backend](https://github.com/SWASTIKpy/online-compiler) — built the backend for an online compiler using Redis-backed job queues and Docker-based sandboxing for secure code execution.<br>
@@ -22,7 +21,7 @@ Currently obsessed with system architecture, Linux, distributed systems, and Gen
 
 <img src="./hd-stack.svg" width="620" alt="stack"/>
 
-<samp>python &nbsp; typescript &nbsp; javascript &nbsp; react &nbsp; node &nbsp; aws &nbsp; fastapi &nbsp; postgres &nbsp; docker &nbsp; git &nbsp; linux</samp>
+<samp>python &nbsp; typescript &nbsp; javascript &nbsp; react &nbsp; bun &nbsp; aws &nbsp; fastapi &nbsp; postgres &nbsp; docker &nbsp; git &nbsp; linux</samp>
 
 <img src="./hd-projects.svg" width="620" alt="projects"/>
 
