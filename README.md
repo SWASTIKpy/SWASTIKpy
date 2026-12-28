@@ -26,9 +26,11 @@ Currently obsessed with system architecture, Linux, distributed systems, and Gen
 
 **[online compiler backend](https://github.com/SWASTIKpy/online-compiler)** — built the backend for an online compiler using Redis-backed job queues and Docker-based sandboxing for secure code execution.<br>
 
-**[Forge-AI](https://github.com/swastikpy/Forge-AI)** &nbsp;·&nbsp; <samp>typescript, Next.js</samp><br>
-AI project builder,<br>
-make projects edit and fix them using agentic ai
+**[Qs-tile](https://github.com/SWASTIKpy/qstile)** &nbsp;·&nbsp; <samp>kotlin</samp><br>
+near native qs tiles and some widgets for cos17 devices which it should have already used by actual users<br>
+
+**[anon-texts](https://github.com/SWASTIKpy/anon-chat)** &nbsp;·&nbsp; <samp>react.js,lua,redis,websockets</samp><br>
+matchmaking based anonymous texting app made for people who wanna talk with someone but cant find anyone according to their personality added matches based on categories using lua script <br>
 
 <img src="./hd-stats.svg" width="620" alt="stats"/>
 
